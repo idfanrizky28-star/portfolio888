@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" fill="none">
+  <defs>
+    <linearGradient id="orbit" x1="10" y1="10" x2="53" y2="52" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#F3D9AA"/>
+      <stop offset="1" stop-color="#C58B50"/>
+    </linearGradient>
+  </defs>
+  <rect x="2.5" y="2.5" width="59" height="59" rx="20" fill="#2A2119" stroke="#E8B66E" stroke-opacity=".6"/>
+  <path d="M9 33C12 16 26 8 39 12c12 3 18 15 14 26-4 12-17 19-29 14-9-4-13-13-9-21 3-7 11-11 19-9" stroke="url(#orbit)" stroke-width="2.2" stroke-linecap="round"/>
+  <text x="32" y="38" fill="#FFF8EE" font-family="Arial, Helvetica, sans-serif" font-size="17" font-weight="700" letter-spacing="-1.2" text-anchor="middle">IRF</text>
+  <circle cx="49" cy="14" r="3" fill="#EF9B7C"/>
+  <path d="M17 48h29" stroke="#EF9B7C" stroke-linecap="round" stroke-opacity=".8"/>
+</svg>
